@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "portfolioApp",
+    "slug": "portfolioApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/profile.jpg",
+    "scheme": "portfolioapp",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/profile.jpg",
+        "backgroundImage": "./assets/images/profile.jpg",
+        "monochromeImage": "./assets/images/profile.jpg"
+      },
+  
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {  "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/profile.jpg"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
