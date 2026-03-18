@@ -10,7 +10,7 @@ export default function Home() {
 
   return (
     <View className="flex-1 items-center justify-center bg-white px-4">
-      {/* Profile Image */}
+     
       <Image
         source={require("../assets/images/profile.jpg")}
         style={{
@@ -21,17 +21,17 @@ export default function Home() {
         resizeMode="cover"
       />
 
-      {/* Name */}
+      
       <Text className="text-2xl font-bold text-blue-900 mt-4">
         Anna Jane B. Cordovilla
       </Text>
 
-      {/* Role */}
+      
       <Text className="text-gray-500 mb-6">
         UI Designer
       </Text>
 
-      {/* View Projects Button */}
+
       <TouchableOpacity
         style={{ width: buttonWidth }}
         className={`bg-blue-500 px-6 py-3 rounded-lg mb-4 ${isWeb ? "hover:bg-purple-600" : ""}`}
@@ -42,7 +42,7 @@ export default function Home() {
         </Text>
       </TouchableOpacity>
 
-      {/* Skills Button */}
+
       <TouchableOpacity
         style={{ width: buttonWidth }}
         className={`bg-pink-400 px-6 py-3 rounded-lg ${isWeb ? "hover:bg-purple-600" : ""}`}
